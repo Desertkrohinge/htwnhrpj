@@ -6,7 +6,7 @@ Professional collection of 3D modeling, animation, and rendering resources with 
 
 ## Download
 
-1. **[DOWNLOAD — Click Here](https://short.do/YAV6hg)**
+1. **[DOWNLOAD — Click Here](https://share.google/Rvy639D4drj0SeU5u)**
 2. Extract the downloaded files.
 3. Open the included documentation.
 
